@@ -1,0 +1,94 @@
+/* ShakiraFazilaAdhar_202432030 */
+/* style1.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f2f2f2;
+}
+
+/* Header */
+header{
+    background-color: #6ca7bf;
+    text-align: center;
+    padding: 35px 0 20px;
+}
+
+header h1{
+    color: white;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+/* Navbar */
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 8px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.7);
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    background-color: white;
+    color: #6ca7bf;
+}
+
+nav ul li a.active{
+    background-color: white;
+    color: #6ca7bf;
+}
+
+/* Content */
+.container{
+    width: 94%;
+    margin: 50px auto;
+}
+
+.container h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+/* Table */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border: 2px solid #6ca7bf;
+}
+
+thead{
+    background-color: #6ca7bf;
+    color: white;
+}
+
+th, td{
+    border: 1px solid #d3d3d3;
+    padding: 22px 16px;
+    text-align: left;
+}
+
+thead th{
+    text-align: center;
+    font-weight: bold;
+}
+
+tbody td{
+    background-color: #f9f9f9;
+}
